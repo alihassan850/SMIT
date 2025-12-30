@@ -1,0 +1,35 @@
+.shadeOfColor {
+   display: flex;
+   justify-content: center;
+   align-items: center ;
+}
+
+.card1 {
+    width: 18rem;
+    height: 50rem;
+    background: rgb(140, 4, 4);
+}
+
+.card2 {
+    width: 18rem;
+    height: 50rem;
+    background: rgb(199, 20, 20);
+}
+
+.card3 {
+    width: 18rem;
+    height: 50rem;
+    background: rgb(185, 45, 45);
+}
+
+.card4 {
+    width: 18rem;
+    height: 50rem;
+    background: rgb(215, 78, 78);
+}
+
+.card5 {
+    width: 18rem;
+    height: 50rem;
+    background: rgb(233, 136, 136);
+}
