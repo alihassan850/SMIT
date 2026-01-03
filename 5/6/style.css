@@ -1,0 +1,109 @@
+.box1{
+    width: 100px;
+    height: 100px;
+    background-color: lightblue;
+    border: 2px solid navy;
+    position: relative;
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+    color: navy;
+
+    animation-name: Round;
+    animation-delay: 1s;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+
+@keyframes Round {
+    0% {
+        top: 0;
+        left: 0;
+    }
+    25% {
+        top: 0;
+        left: 50%;
+    }
+    50% {
+        top: 50%;
+        left: 50%;
+    }
+    75% {
+        top: 50%;
+        left: 0;
+    }
+}
+
+.box1{
+    width: 100px;
+    height: 100px;
+    background-color: lightblue;
+    border: 2px solid navy;
+    position: relative;
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+    color: navy;
+
+    animation-name: boxRound1;
+    animation-delay: 1s;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    animation-direction: forwards;
+}
+
+@keyframes boxRound1 {
+    0% {
+        top: 0;
+        left: 0;
+    }
+    25% {
+        top: 0;
+        left: 50%;
+    }
+    50% {
+        top: 50%;
+        left: 50%;
+    }
+    75% {
+        top: 50%;
+        left: 0;
+    }
+}
+
+.box2{
+    width: 100px;
+    height: 100px;
+    background-color: lightcoral;
+    border: 2px solid darkred;
+    position: relative;
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+    color: darkred;
+
+    animation-name: boxRound2;
+    animation-delay: 1s;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    animation-direction: reverse;
+}
+
+@keyframes boxRound2 {
+    0% {
+        top: 0;
+        left: 0;
+    }
+    25% {
+        top: 0;
+        left: 50%;
+    }
+    50% {
+        top: 50%;
+        left: 50%;
+    }
+    75% {
+        top: 50%;
+        left: 0;
+    }
+}

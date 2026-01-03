@@ -3,18 +3,45 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Scrollly</title>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <style>
+     .my-color {
+      background: #2E8792;
+     }
+
+     .button-color{
+      background: #0E626D;
+     }
+
+      .feature-card {
+    transition: all 0.3s ease;
+      }
+    .feature-card .card {
+    border: none;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      }
+
+  .feature-card:target {
+    transform: scale(1.05);
+    border: 3px solid #42C9DB;
+    box-shadow: 0 0 20px #89f1ff;
+    background-color: #e7f1ff;
+      }
+
+    </style>
 </head>
 <body>
 <!-- NavBar -->
- <nav class="navbar navbar-expand-lg bg-primary">
+ <nav class="navbar navbar-expand-lg  my-color">
   <div class="container-fluid">
-    <a class="navbar-brand text-white" href="#">Navbar</a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+    <a class="navbar-brand text-white" href="#">Scrollly</a>
+    <button class="navbar-toggler " type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
       <span class="navbar-toggler-icon"></span>
     </button>
-    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+
+    <div class="collapse navbar-collapse " id="navbarSupportedContent">
       <ul class="navbar-nav me-auto mb-2 mb-lg-0">
         <li class="nav-item">
           <a class="nav-link active text-white" aria-current="page" href="#">Home</a>
@@ -34,9 +61,11 @@
           </ul>
         </li>
       </ul>
+
+
       <form class="d-flex" role="search">
         <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
-        <button class="btn btn-outline-success border-white text-white" type="submit">Search</button>
+        <button class="btn btn-light border-white text-white button-color" type="submit">Search</button>
       </form>
     </div>
   </div>
@@ -47,9 +76,9 @@
 
 <section class="bg-white text-black text-center py-5">
   <div class="container">
-    <h1 class="display-4">Welcome to Our Website</h1>
-    <p class="lead">We provide amazing solutions to grow your business.</p>
-    <a href="#" class="btn btn-light btn-lg mt-3 bg-primary text-white">Get Started</a>
+    <h1 class="display-4">Welcome to Scrollly</h1>
+    <p class="lead">Emphasizes scrolling and selecting blog content.</p>
+    <a href="#" class="btn btn-light btn-lg mt-3 text-white button-color">Get Started</a>
   </div>
 </section>
 
@@ -98,7 +127,7 @@
   <div class="container g-5">
     <h2 class="text-center mb-4">Our Features</h2>
     <div class="row">
-      <div class="col-md-3 mb-3">
+      <div class="col-md-3 mb-3 feature-card" id ="card1">
         <div class="card" style="width: 18rem; height: 25rem;">
             <img src="image/Graphic design Poster.jpg" class="card-img-top h-75 w-100" alt="...">
          <div class="card-body">
@@ -107,7 +136,7 @@
         </div>
       </div>
       
-     <div class="col-md-3 mb-3">
+     <div class="col-md-3 mb-3 feature-card" id="card2">
         <div class="card" style="width: 18rem; height: 25rem;">
             <img src="image/Web design Poster.jpg" class="card-img-top h-75 w-100" alt="...">
          <div class="card-body">
@@ -117,7 +146,7 @@
       </div>
 
 
-      <div class="col-md-3 mb-3">
+      <div class="col-md-3 mb-3 feature-card" id ="card3">
         <div class="card" style="width: 18rem; height: 25rem;">
             <img src="image/Ai Poster.jpg" class="card-img-top h-75 w-100" alt="...">
          <div class="card-body">
@@ -126,7 +155,7 @@
         </div>
       </div>
 
-      <div class="col-md-3 mb-3">
+      <div class="col-md-3 mb-3 feature-card" id="card4">
         <div class="card" style="width: 18rem; height: 25rem;">
             <img src="image/Robotics Poster.jpg" class="card-img-top h-75 w-100" alt="...">
          <div class="card-body">
@@ -135,7 +164,7 @@
         </div>
       </div>
 
-        <div class="col-md-3 mb-3">
+        <div class="col-md-3 mb-3 feature-card" id="card5">
         <div class="card" style="width: 18rem; height: 25rem;">
             <img src="image/Book Poster.jpg" class="card-img-top h-75 w-100" alt="...">
          <div class="card-body">
@@ -144,7 +173,7 @@
         </div>
       </div>
 
-        <div class="col-md-3 mb-3">
+        <div class="col-md-3 mb-3 feature-card" id="card6">
         <div class="card" style="width: 18rem; height: 25rem;">
             <img src="image/Observe Poster.jpg" class="card-img-top h-75 w-100" alt="...">
          <div class="card-body">
@@ -153,7 +182,7 @@
         </div>
       </div>
 
-        <div class="col-md-3 mb-3">
+        <div class="col-md-3 mb-3 feature-card" id="card7">
         <div class="card" style="width: 18rem; height: 25rem;">
             <img src="image/Digital Revolution Poster.jpg" class="card-img-top h-75 w-100" alt="...">
          <div class="card-body">
@@ -162,7 +191,7 @@
         </div>
       </div>
 
-        <div class="col-md-3 mb-3">
+        <div class="col-md-3 mb-3 feature-card" id="card8">
         <div class="card" style="width: 18rem; height: 25rem;">
             <img src="image/Quit worrying about robots Poster.jpg" class="card-img-top h-75 w-100" alt="...">
          <div class="card-body">
@@ -179,19 +208,22 @@
 
 <div class="btn-toolbar d-flex justify-content-center align-items-center pb-3" role="toolbar" aria-label="Toolbar with button groups">
   <div class="btn-group me-2" role="group" aria-label="First group">
-    <button type="button" class="btn btn-primary">1</button>
-    <button type="button" class="btn btn-primary">2</button>
-    <button type="button" class="btn btn-primary">3</button>
-    <button type="button" class="btn btn-primary">4</button>
+    <a href="#card1" class="btn button-color text-white">1</a>
+    <a href="#card2" class="btn button-color text-white">2</a>
+    <a href="#card3" class="btn button-color text-white">3</a>
+    <a href="#card4" class="btn button-color text-white">4</a>
+
   </div>
-  <div class="btn-group me-2" role="group" aria-label="Second group">
-    <button type="button" class="btn btn-primary">5</button>
-    <button type="button" class="btn btn-primary">6</button>
-    <button type="button" class="btn btn-primary">7</button>
-  </div>
-  <div class="btn-group" role="group" aria-label="Third group">
-    <button type="button" class="btn btn-primary">8</button>
-  </div>
+  <div class="btn-group me-2" role="group" aria-label="First group">
+    <a href="#card5" class="btn button-color text-white">5</a>
+    <a href="#card6" class="btn button-color text-white">6</a>
+    <a href="#card7" class="btn button-color text-white">7</a>
+    <a href="#card8" class="btn button-color text-white">8</a>
+
+   
+<div id="reset"></div>
+ <a href="#reset" class="btn btn-secondary">Reset</a>
+
 </div>
  
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
